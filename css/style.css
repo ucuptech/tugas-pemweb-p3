@@ -1,0 +1,24 @@
+body {
+  background-color: #000;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+}
+
+.post-img {
+  height: 250px;
+  object-fit: cover;
+}
+
+footer {
+  border-top: 1px solid #333;
+  margin-top: 50px;
+  padding: 20px 0;
+  text-align: center;
+  color: #aaa;
+}
